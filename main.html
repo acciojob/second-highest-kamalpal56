@@ -20,7 +20,7 @@
                }
 			let first=maxi;
 			let flag=0;
-			let second=Number.MIN_SAFE_INTEGER; 
+			let second=-Infinity; 
 			
 			for(let i=0; i<arr.length; i++){
 				if(arr[i]<first){
@@ -28,8 +28,8 @@
 					flag=1;
                   }
                }
-			if(flag==0){
-                      return -Infinity
+			if(flag===0){
+                      return -Infinity;
 			}
 			return second;
 		}
