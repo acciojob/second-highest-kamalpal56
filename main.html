@@ -12,9 +12,26 @@
 			//Write your code here  
 			if(arr.length<=1){
 				return -Infinity;
-}
-			arr.sort();
-			return arr[1];
+             }
+			
+			let maxi=arr[0];
+			for(let i=0; i<arr.length; i++){
+				maxi=Math.max(maxi,arr[i]);
+               }
+			let first=maxi;
+			let flag=0;
+			let second=number.MIN_SAFE_INTEGER; 
+			maxi=number.MIN_SAFE_INTEGER;
+			for(let i=0; i<arr.length; i++){
+				if(arr[i]<first){
+					second=Math.max(second,arr[i]);
+					flag=1;
+                  }
+               }
+			if(!flag){
+                      return -infinity
+			}
+			return second;
 		}
 
 		function Main() {
@@ -26,7 +43,7 @@
 			
 			alert(secondHighest(arr));
 		}   
-		Main(); 
+		Main();   
 		
 	</script>
 
